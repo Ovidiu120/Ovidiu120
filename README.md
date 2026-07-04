@@ -1,18 +1,23 @@
 # 👋 Hi, I'm Ovidiu
 
-Aspiring SOC Analyst focused on cybersecurity operations, incident response, and threat detection.
+Cybersecurity professional with an interest in both Security Operations (SOC) and Governance, Risk, and Compliance (GRC).
 
-Building practical, hands-on experience through SOC simulation projects, including phishing analysis, brute force detection, and incident triage, with a focus on structured investigation and real-world security workflows.
+With a bachelor's degree in Business and Marketing, I bring a business-focused perspective to cybersecurity, understanding that effective security is about protecting organizational objectives, managing risk, and supporting compliance alongside technical defense.
+
+Building practical, hands-on experience through cybersecurity labs and simulations, including incident response, phishing analysis, brute force detection, and security investigations, while developing a strong understanding of security governance, risk management, and industry best practices.
 
 ---
 
 ## 🔍 Focus Areas
-- SOC Operations
+- Security Operations (SOC)
 - Incident Response
 - Threat Detection
 - Log Analysis
 - Phishing Analysis
-- Cloud Security (AWS / Azure fundamentals)
+- Governance, Risk & Compliance (GRC)
+- Risk Assessment
+- Security Awareness
+- Cloud Security (AWS / Azure Fundamentals)
 
 ---
 
@@ -37,3 +42,4 @@ Building practical, hands-on experience through SOC simulation projects, includi
 - CompTIA Security+
 - AWS Cloud Security Basics
 - Microsoft Azure Security Basics
+- Governance, Risk & Compliance (GRC) Fundamentals
