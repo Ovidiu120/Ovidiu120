@@ -1,45 +1,36 @@
-# 👋 Hi, I'm Ovidiu
+# Hi, I'm Ovidiu
 
-Cybersecurity professional with an interest in both Security Operations (SOC) and Governance, Risk, and Compliance (GRC).
+Aspiring cybersecurity analyst focused on Security Operations (SOC), incident response, threat detection and Governance, Risk & Compliance (GRC).
 
-With a bachelor's degree in Business and Marketing, I bring a business-focused perspective to cybersecurity, understanding that effective security is about protecting organizational objectives, managing risk, and supporting compliance alongside technical defense.
+My bachelor's degree in Business and Marketing complements my cybersecurity training with a business-focused approach to risk, compliance and security operations.
 
-Building practical, hands-on experience through cybersecurity labs and simulations, including incident response, phishing analysis, brute force detection, and security investigations, while developing a strong understanding of security governance, risk management, and industry best practices.
+## Cybersecurity portfolio
 
----
+Educational labs using simulated evidence:
 
-## 🔍 Focus Areas
-- Security Operations (SOC)
-- Incident Response
-- Threat Detection
-- Log Analysis
-- Phishing Analysis
-- Governance, Risk & Compliance (GRC)
-- Risk Assessment
-- Security Awareness
-- Cloud Security (AWS / Azure Fundamentals)
+- [Brute Force Analysis](https://github.com/Ovidiu120/cyber-lab-1/tree/main/1-bruteforce-analysis) — authentication log investigation and mitigation.
+- [Phishing Analysis](https://github.com/Ovidiu120/cyber-lab-1/tree/main/2-phishing-analysis) — suspicious email analysis and incident documentation.
+- [SOC Alert Dashboard](https://github.com/Ovidiu120/cyber-lab-1/tree/main/3-soc-alert-dashboard) — alert triage and severity classification.
 
----
+## Technical focus
 
-## 🧠 Projects 
-- SOC Alert Analysis Lab
-- Phishing Investigation Lab
-- Brute Force Detection Lab
-- and many more to come
----
+- Security monitoring, log analysis, phishing triage and incident response
+- Splunk, Security Onion and Wireshark — learning and lab practice
+- Windows, networking and cloud security fundamentals (AWS / Azure)
+- Security governance, risk assessment and compliance
 
-## 📜 Certifications
-- (ISC)² Certified in Cybersecurity (CC)
-- Google Cybersecurity Certificate
+## Certifications
+
+- ISC2 Certified in Cybersecurity (CC)
+- Google Cybersecurity Professional Certificate
 - Google Cloud Cybersecurity Certificate
-- Deloitte Cyber Simulation (Forage)
-- Mastercard Cyber Simulation (Forage)
-- CompTIA Security+ (In Progress)
-- and many more to come
----
 
-## ⚙️ Currently Learning
-- CompTIA Security+
-- AWS Cloud Security Basics
-- Microsoft Azure Security Basics
-- Governance, Risk & Compliance (GRC) Fundamentals
+## Professional development
+
+- CompTIA Security+ — in progress
+- CompTIA PenTest+ — in progress
+- Deloitte and Mastercard cybersecurity job simulations (Forage)
+
+## Currently learning
+
+SIEM detection, incident investigation, cloud security and security governance.
