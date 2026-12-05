@@ -12,6 +12,8 @@ Educational labs using simulated evidence:
 - [Phishing Analysis](https://github.com/Ovidiu120/cyber-lab-1/tree/main/2-phishing-analysis) — suspicious email analysis and incident documentation.
 - [SOC Alert Dashboard](https://github.com/Ovidiu120/cyber-lab-1/tree/main/3-soc-alert-dashboard) — alert triage and severity classification.
 
+[View all 13 cybersecurity labs](https://github.com/Ovidiu120/cyber-lab-1) — includes Windows monitoring, Splunk detection, network analysis, Security Onion, Python IOC scanning, incident response, static analysis, vulnerability assessment, Active Directory and GRC. New labs are starter exercises awaiting hands-on validation.
+
 ## Technical focus
 
 - Security monitoring, log analysis, phishing triage and incident response
