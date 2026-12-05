@@ -30,6 +30,7 @@ Educational labs using simulated evidence:
 ## Professional development
 
 - CompTIA Security+ — in progress
+- CompTIA SecurityAI+ - in progress
 - CompTIA PenTest+ — in progress
 - Deloitte and Mastercard cybersecurity job simulations (Forage)
 
